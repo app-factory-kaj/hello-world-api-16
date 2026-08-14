@@ -1,0 +1,15 @@
+{
+  "requirements": [
+    {
+      "id": "REQ-001",
+      "statement": "An API Consumer can call a single endpoint and receive a fixed Hello, World greeting",
+      "stories": [1],
+      "criteria": [
+        { "id": "AC-001-a", "must": "Calling the endpoint returns an HTTP 200 response", "method": "e2e" },
+        { "id": "AC-001-b", "must": "The response body contains a fixed Hello, World greeting message", "method": "e2e" },
+        { "id": "AC-001-c", "must": "The response is returned without requiring any authentication or credentials", "method": "e2e" },
+        { "id": "AC-001-d", "must": "The endpoint returns the same fixed greeting regardless of any input or query parameters supplied", "method": "e2e" }
+      ]
+    }
+  ]
+}

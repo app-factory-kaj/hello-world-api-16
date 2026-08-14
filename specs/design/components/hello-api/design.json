@@ -1,0 +1,19 @@
+{
+  "name": "hello-api",
+  "type": "service",
+  "version": "0.1.0",
+  "language": "Ballerina",
+  "buildpack": "docker",
+  "appPath": "hello-api",
+  "entrypoint": "deployment/service",
+  "exposure": "internet",
+  "stories": [
+    1
+  ],
+  "dependencies": [],
+  "description": "A single-purpose reference API that returns a fixed 'Hello, World' greeting on one endpoint. Takes no input, requires no authentication, and persists nothing — it exists solely to let callers verify the deployment pipeline and connectivity work end to end. Does not support personalization, does not expose any other business logic, and has no UI.",
+  "skillsPinned": [
+    "openapi-conventions",
+    "ballerina"
+  ]
+}
